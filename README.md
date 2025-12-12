@@ -1,0 +1,2 @@
+# awsupdate-ops-agent
+アップデートセミナーエージェント
